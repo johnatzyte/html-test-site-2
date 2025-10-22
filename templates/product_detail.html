@@ -1,0 +1,62 @@
+{% extends "base.html" %}
+
+{% block title %}{{ product.name }} — AV4All{% endblock %}
+
+{% block content %}
+  <div id="product-detail" class="grid grid-cols-1 md:grid-cols-2 gap-8">
+    <div class="product-media">
+      <div class="product-media__placeholder bg-light-card dark:bg-dark-card rounded-lg flex items-center justify-center" style="height:320px; border: 1px solid #ff00c1;">
+        <span class="text-sm text-medium-text dark:text-medium-text">No image</span>
+      </div>
+    </div>
+    <div class="product-main">
+      <h2 id="product-title" class="text-3xl font-bold font-mono text-dark-text dark:text-light-text">{{ product.name }}</h2>
+      <p id="product-meta" class="text-sm text-medium-text dark:text-medium-text mt-1 mb-2">SKU: <span class="meta-sku">{{ product.sku }}</span> &middot; Brand: <span class="meta-brand">{{ product.brand }}</span> &middot; Category: <a class="meta-category text-secondary hover:text-primary" href="/products?category={{ product.category|urlencode }}">{{ product.category }}</a></p>
+      
+      <!-- Buybox -->
+      <div id="buybox" class="mt-6 p-4 border border-primary/50 rounded-lg bg-light-card dark:bg-dark-card shadow-[0_0_15px_rgba(255,0,193,0.3)] w-full max-w-sm">
+        <div class="mb-4">
+          <div class="text-sm text-medium-text dark:text-medium-text">Price</div>
+          <div class="text-2xl text-secondary font-bold">
+            {% if product.salePrice %}
+              <span class="line-through text-medium-text/70 dark:text-medium-text/70 mr-2">{{ product.currency }} {{ '%.2f'|format(product.price) }}</span>
+              <span>{{ product.currency }} {{ '%.2f'|format(product.salePrice) }}</span>
+            {% else %}
+              {{ product.currency }} {{ '%.2f'|format(product.price) }}
+            {% endif %}
+          </div>
+        </div>
+
+        <form action="#" method="post" class="space-y-4">
+          <div class="flex items-center gap-3">
+            <label for="quantity" class="text-sm font-mono text-dark-text dark:text-light-text">Quantity</label>
+            <input id="quantity" name="quantity" type="number" min="1" value="1" class="w-20 bg-light-bg dark:bg-dark-bg border border-primary/50 rounded px-2 py-1 text-sm text-dark-text dark:text-light-text" />
+            <div class="text-sm text-medium-text dark:text-medium-text ml-auto">{% if product.inStock %}{{ product.stockQuantity }} available{% else %}Out of stock{% endif %}</div>
+          </div>
+
+          <div class="flex gap-3">
+            <button type="button" class="flex-1 bg-primary text-dark-bg font-bold px-4 py-2 rounded-md hover:bg-secondary transition-colors">Add to cart</button>
+            <button type="button" class="border border-secondary/50 text-secondary font-bold px-4 py-2 rounded-md hover:bg-secondary hover:text-dark-bg transition-colors">Buy now</button>
+          </div>
+        </form>
+      </div>
+
+      <p id="product-desc" class="mt-6 text-dark-text dark:text-light-text">{{ product.description }}</p>
+
+      <ul id="product-specs" class="mt-4 text-sm text-medium-text dark:text-medium-text space-y-1 font-mono">
+        <li class="spec-weight">Weight: <span class="spec-value text-dark-text dark:text-light-text">{{ product.weight }} {{ product.weightUnit }}</span></li>
+        <li class="spec-dimensions">Dimensions: <span class="spec-value text-dark-text dark:text-light-text">{{ product.dimensions.length }} x {{ product.dimensions.width }} x {{ product.dimensions.height }} {{ product.dimensions.unit }}</span></li>
+        <li class="spec-gtin">GTIN: <span class="spec-value text-dark-text dark:text-light-text">{{ product.gtin }}</span></li>
+        <li class="spec-rating">Rating: <span class="spec-value text-dark-text dark:text-light-text">{{ product.averageRating }}</span> (<span class="spec-value">{{ product.reviewCount }}</span> reviews)</li>
+      </ul>
+
+      <div id="product-tags" class="mb-3 mt-4 product-tags">
+        {% for t in product.tags %}
+          <span class="inline-block bg-light-card dark:bg-dark-card border border-secondary/50 text-secondary rounded-full px-3 py-1 mr-2 text-xs font-mono">{{ t }}</span>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+
+  <p class="mt-8"><a class="text-secondary hover:text-primary font-mono" href="/products">&larr; Back to products</a></p>
+{% endblock %}

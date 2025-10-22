@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+
+{% block title %}AV4All - Welcome{% endblock %}
+
+{% block content %}
+  <div class="text-center py-16">
+    <h1 class="text-5xl font-mono font-bold text-primary">Welcome to AV4All</h1>
+    <p class="mt-4 text-xl text-medium-text dark:text-medium-text">Your one-stop shop for futuristic audio and video gear.</p>
+    <div class="mt-8">
+      <a href="/products" class="bg-secondary text-dark-bg font-bold px-8 py-3 rounded-md hover:bg-primary transition-all duration-300 text-lg">Explore Products</a>
+    </div>
+  </div>
+
+  <div class="mt-16">
+    <h2 class="text-3xl font-mono font-bold text-center text-dark-text dark:text-light-text">Featured Categories</h2>
+    <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-8">
+      {% for category in featured_categories %}
+      <a href="{{ url_for('list_products', category=category.name) }}" class="block bg-light-card dark:bg-dark-card border border-primary/30 rounded-lg p-6 text-center hover:border-primary transition-all duration-300">
+        <h3 class="font-mono text-2xl text-secondary">{{ category.name }}</h3>
+        <p class="mt-2 text-medium-text dark:text-medium-text">{{ category.count }} products</p>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+{% endblock %}

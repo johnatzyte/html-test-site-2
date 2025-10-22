@@ -1,0 +1,2648 @@
+[
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000131",
+    "sku": "SPKR-AUD-W360",
+    "name": "AudioSphere Wave 360",
+    "description": "Portable 360-degree sound Bluetooth speaker with IPX7 waterproofing and 15-hour battery.",
+    "price": 149.0,
+    "currency": "USD",
+    "salePrice": 129.0,
+    "inStock": true,
+    "stockQuantity": 130,
+    "brand": "AudioSphere",
+    "category": "Speakers",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.7,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 18.0,
+      "width": 8.0,
+      "height": 8.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "speakers",
+      "bluetooth",
+      "portable",
+      "waterproof",
+      "360-sound"
+    ],
+    "averageRating": 4.6,
+    "reviewCount": 312,
+    "gtin": "0009988776741"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000132",
+    "sku": "SPKR-RES-R5",
+    "name": "Resonate R-5 Bookshelf",
+    "description": "Pair of passive 2-way bookshelf speakers with 5-inch woofer. Clear, natural Hi-Fi sound.",
+    "price": 299.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 45,
+    "brand": "Resonate",
+    "category": "Speakers",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 11.0,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 30.0,
+      "width": 18.0,
+      "height": 22.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "speakers",
+      "bookshelf",
+      "hifi",
+      "passive",
+      "wired"
+    ],
+    "averageRating": 4.8,
+    "reviewCount": 110,
+    "gtin": "0009988776742"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000133",
+    "sku": "SPKR-CLA-S1",
+    "name": "Clarity Home S1",
+    "description": "Compact smart speaker with built-in voice assistant and multi-room audio capabilities.",
+    "price": 99.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 210,
+    "brand": "Clarity",
+    "category": "Speakers",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.8,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 15.0,
+      "width": 10.0,
+      "height": 10.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "speakers",
+      "smart",
+      "wifi",
+      "voice-assistant",
+      "multi-room"
+    ],
+    "averageRating": 4.5,
+    "reviewCount": 450,
+    "gtin": "0009988776743"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000134",
+    "sku": "SPKR-BAS-B51",
+    "name": "BassCore Bar 5.1",
+    "description": "5.1 channel soundbar with wireless subwoofer and detachable surround speakers.",
+    "price": 499.0,
+    "currency": "USD",
+    "salePrice": 449.0,
+    "inStock": true,
+    "stockQuantity": 30,
+    "brand": "BassCore",
+    "category": "Speakers",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 8.5,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 90.0,
+      "width": 8.0,
+      "height": 10.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "speakers",
+      "soundbar",
+      "home-theater",
+      "subwoofer",
+      "wireless"
+    ],
+    "averageRating": 4.6,
+    "reviewCount": 189,
+    "gtin": "0009988776744"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000135",
+    "sku": "SPKR-ECH-T20",
+    "name": "EchoField T20 Tower",
+    "description": "Pair of dual 6-inch floorstanding Hi-Fi speakers. Powerful, room-filling sound.",
+    "price": 799.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 15,
+    "brand": "EchoField",
+    "category": "Speakers",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 36.0,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 95.0,
+      "width": 20.0,
+      "height": 28.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "speakers",
+      "floorstanding",
+      "hifi",
+      "wired",
+      "tower"
+    ],
+    "averageRating": 4.8,
+    "reviewCount": 72,
+    "gtin": "0009988776745"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000136",
+    "sku": "SPKR-APX-A21",
+    "name": "Apex Arena 2.1",
+    "description": "2.1 desktop speaker system with compact subwoofer and RGB lighting for gaming.",
+    "price": 119.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 90,
+    "brand": "Apex Audio",
+    "category": "Speakers",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 3.5,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 25.0,
+      "width": 20.0,
+      "height": 18.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "speakers",
+      "desktop",
+      "pc",
+      "2.1-channel",
+      "gaming",
+      "rgb"
+    ],
+    "averageRating": 4.4,
+    "reviewCount": 166,
+    "gtin": "0009988776746"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000137",
+    "sku": "SPKR-BAS-S10",
+    "name": "BassCore Sub 10",
+    "description": "10-inch active home theater subwoofer with 300W peak power and front-firing port.",
+    "price": 249.0,
+    "currency": "USD",
+    "salePrice": 229.0,
+    "inStock": true,
+    "stockQuantity": 50,
+    "brand": "BassCore",
+    "category": "Speakers",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 12.0,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 40.0,
+      "width": 35.0,
+      "height": 38.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "speakers",
+      "subwoofer",
+      "home-theater",
+      "active",
+      "wired"
+    ],
+    "averageRating": 4.7,
+    "reviewCount": 105,
+    "gtin": "0009988776747"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000138",
+    "sku": "SPKR-AUD-GO",
+    "name": "AudioSphere Go Mini",
+    "description": "Ultra-portable clip-on Bluetooth speaker. 10-hour battery, IP67 dust/waterproof.",
+    "price": 49.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 400,
+    "brand": "AudioSphere",
+    "category": "Speakers",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.2,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 10.0,
+      "width": 10.0,
+      "height": 4.5,
+      "unit": "cm"
+    },
+    "tags": [
+      "speakers",
+      "bluetooth",
+      "portable",
+      "waterproof",
+      "clip-on"
+    ],
+    "averageRating": 4.5,
+    "reviewCount": 512,
+    "gtin": "0009988776748"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000139",
+    "sku": "SPKR-ZEN-M5",
+    "name": "Zenith Studio M5",
+    "description": "Pair of professional 5-inch active studio monitors. Flat frequency response for mixing.",
+    "price": 399.0,
+    "currency": "USD",
+    "salePrice": 379.0,
+    "inStock": true,
+    "stockQuantity": 38,
+    "brand": "Zenith Audio",
+    "category": "Speakers",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 9.0,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 28.0,
+      "width": 19.0,
+      "height": 22.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "speakers",
+      "studio",
+      "monitor",
+      "active",
+      "pro",
+      "wired"
+    ],
+    "averageRating": 4.8,
+    "reviewCount": 99,
+    "gtin": "0009988776749"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000140",
+    "sku": "SPKR-RES-A100",
+    "name": "Resonate A-100 Active",
+    "description": "Powered Hi-Fi bookshelf speakers with 100W internal amp, Bluetooth, and Phono input.",
+    "price": 599.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 25,
+    "brand": "Resonate",
+    "category": "Speakers",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 14.0,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 32.0,
+      "width": 20.0,
+      "height": 24.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "speakers",
+      "bookshelf",
+      "hifi",
+      "active",
+      "bluetooth",
+      "phono"
+    ],
+    "averageRating": 4.7,
+    "reviewCount": 81,
+    "gtin": "0009988776750"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000141",
+    "sku": "SPKR-CLA-S3P",
+    "name": "Clarity Home S3 Pro",
+    "description": "High-fidelity smart speaker with Dolby Atmos, spatial audio, and room calibration.",
+    "price": 399.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 40,
+    "brand": "Clarity",
+    "category": "Speakers",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 3.2,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 25.0,
+      "width": 18.0,
+      "height": 18.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "speakers",
+      "smart",
+      "wifi",
+      "dolby-atmos",
+      "premium"
+    ],
+    "averageRating": 4.8,
+    "reviewCount": 130,
+    "gtin": "0009988776751"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000142",
+    "sku": "SPKR-BAS-B20",
+    "name": "BassCore Bar 2.0",
+    "description": "Compact 2.0 channel soundbar. Simple upgrade for TV audio with Bluetooth.",
+    "price": 89.0,
+    "currency": "USD",
+    "salePrice": 79.0,
+    "inStock": true,
+    "stockQuantity": 150,
+    "brand": "BassCore",
+    "category": "Speakers",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 1.8,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 80.0,
+      "width": 7.0,
+      "height": 7.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "speakers",
+      "soundbar",
+      "tv",
+      "budget",
+      "bluetooth"
+    ],
+    "averageRating": 4.3,
+    "reviewCount": 240,
+    "gtin": "0009988776752"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000143",
+    "sku": "SPKR-TER-ROCK",
+    "name": "Terra Outdoor Rock",
+    "description": "Weatherproof passive outdoor rock speaker. Blends into your garden landscape.",
+    "price": 129.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 65,
+    "brand": "Terra",
+    "category": "Speakers",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 4.5,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 30.0,
+      "width": 25.0,
+      "height": 28.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "speakers",
+      "outdoor",
+      "weatherproof",
+      "garden",
+      "passive"
+    ],
+    "averageRating": 4.5,
+    "reviewCount": 55,
+    "gtin": "0009988776753"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000144",
+    "sku": "SPKR-AUD-P1000",
+    "name": "AudioSphere Party 1000",
+    "description": "Large portable party speaker with 1000W peak, DJ effects, mic/guitar inputs, and RGB lights.",
+    "price": 449.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": false,
+    "stockQuantity": 0,
+    "brand": "AudioSphere",
+    "category": "Speakers",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 15.0,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 70.0,
+      "width": 35.0,
+      "height": 35.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "speakers",
+      "party",
+      "bluetooth",
+      "portable",
+      "rgb",
+      "karaoke"
+    ],
+    "averageRating": 4.7,
+    "reviewCount": 130,
+    "gtin": "0009988776754"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000145",
+    "sku": "SPKR-RHY-W5",
+    "name": "Rhythm W-5",
+    "description": "Pair of wireless multi-room Wi-Fi bookshelf speakers. Hi-Res Audio compatible.",
+    "price": 499.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 28,
+    "brand": "Rhythm",
+    "category": "Speakers",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 7.0,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 25.0,
+      "width": 15.0,
+      "height": 18.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "speakers",
+      "bookshelf",
+      "hifi",
+      "wireless",
+      "wifi",
+      "multi-room"
+    ],
+    "averageRating": 4.6,
+    "reviewCount": 63,
+    "gtin": "0009988776755"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000146",
+    "sku": "SPKR-APX-PA15",
+    "name": "Apex PA 15",
+    "description": "15-inch active 1200W PA speaker with Bluetooth streaming and 2-channel mixer.",
+    "price": 379.0,
+    "currency": "USD",
+    "salePrice": 349.0,
+    "inStock": true,
+    "stockQuantity": 32,
+    "brand": "Apex Audio",
+    "category": "Speakers",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 17.0,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 75.0,
+      "width": 45.0,
+      "height": 40.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "speakers",
+      "pa",
+      "pro-audio",
+      "active",
+      "bluetooth",
+      "live-sound"
+    ],
+    "averageRating": 4.5,
+    "reviewCount": 48,
+    "gtin": "0009988776756"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000147",
+    "sku": "SPKR-RES-RC1",
+    "name": "Resonate R-C1 Center",
+    "description": "Dedicated passive center channel speaker for clear dialogue in home theater setups.",
+    "price": 199.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 42,
+    "brand": "Resonate",
+    "category": "Speakers",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 6.0,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 18.0,
+      "width": 45.0,
+      "height": 20.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "speakers",
+      "center-channel",
+      "home-theater",
+      "hifi",
+      "passive"
+    ],
+    "averageRating": 4.7,
+    "reviewCount": 39,
+    "gtin": "0009988776757"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000148",
+    "sku": "SPKR-CLA-SMINI",
+    "name": "Clarity Home Mini",
+    "description": "Small smart speaker with voice assistant. Perfect for bedrooms or kitchens.",
+    "price": 49.0,
+    "currency": "USD",
+    "salePrice": 39.0,
+    "inStock": true,
+    "stockQuantity": 500,
+    "brand": "Clarity",
+    "category": "Speakers",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.35,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 10.0,
+      "width": 10.0,
+      "height": 8.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "speakers",
+      "smart",
+      "wifi",
+      "compact",
+      "voice-assistant"
+    ],
+    "averageRating": 4.4,
+    "reviewCount": 612,
+    "gtin": "0009988776758"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000149",
+    "sku": "SPKR-BAS-S12P",
+    "name": "BassCore Sub 12 Pro",
+    "description": "12-inch active subwoofer with app control and DSP room correction.",
+    "price": 599.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 20,
+    "brand": "BassCore",
+    "category": "Speakers",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 19.0,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 45.0,
+      "width": 42.0,
+      "height": 44.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "speakers",
+      "subwoofer",
+      "home-theater",
+      "pro",
+      "active",
+      "dsp"
+    ],
+    "averageRating": 4.8,
+    "reviewCount": 81,
+    "gtin": "0009988776759"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000150",
+    "sku": "SPKR-AUD-RETRO",
+    "name": "AudioSphere Vibe",
+    "description": "Retro-styled portable Bluetooth speaker with analog knobs and rich, warm sound.",
+    "price": 249.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 55,
+    "brand": "AudioSphere",
+    "category": "Speakers",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 2.5,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 28.0,
+      "width": 15.0,
+      "height": 16.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "speakers",
+      "bluetooth",
+      "retro",
+      "portable",
+      "home"
+    ],
+    "averageRating": 4.7,
+    "reviewCount": 190,
+    "gtin": "0009988776760"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000151",
+    "sku": "SPKR-ZEN-M8",
+    "name": "Zenith Studio M8",
+    "description": "Pair of professional 8-inch 3-way active studio monitors for critical accuracy.",
+    "price": 999.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 12,
+    "brand": "Zenith Audio",
+    "category": "Speakers",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 22.0,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 40.0,
+      "width": 28.0,
+      "height": 32.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "speakers",
+      "studio",
+      "monitor",
+      "active",
+      "pro",
+      "3-way"
+    ],
+    "averageRating": 4.9,
+    "reviewCount": 44,
+    "gtin": "0009988776761"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000152",
+    "sku": "SPKR-TER-PATIO",
+    "name": "Terra Patio Bar",
+    "description": "Weatherproof passive outdoor soundbar for patios and decks. Requires amplifier.",
+    "price": 299.0,
+    "currency": "USD",
+    "salePrice": 279.0,
+    "inStock": true,
+    "stockQuantity": 33,
+    "brand": "Terra",
+    "category": "Speakers",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 5.5,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 100.0,
+      "width": 10.0,
+      "height": 10.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "speakers",
+      "soundbar",
+      "outdoor",
+      "weatherproof",
+      "passive"
+    ],
+    "averageRating": 4.4,
+    "reviewCount": 29,
+    "gtin": "0009988776762"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000153",
+    "sku": "SPKR-CLA-HUB",
+    "name": "Clarity Home Hub",
+    "description": "Smart speaker with 7-inch display for video calls, recipes, and content.",
+    "price": 179.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 70,
+    "brand": "Clarity",
+    "category": "Speakers",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 1.1,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 20.0,
+      "width": 15.0,
+      "height": 10.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "speakers",
+      "smart",
+      "wifi",
+      "display",
+      "voice-assistant"
+    ],
+    "averageRating": 4.6,
+    "reviewCount": 205,
+    "gtin": "0009988776763"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000154",
+    "sku": "SPKR-APX-D20",
+    "name": "Apex Desktop 2.0",
+    "description": "Simple, compact 2.0 channel USB-powered desktop speakers for PC or laptop.",
+    "price": 29.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 350,
+    "brand": "Apex Audio",
+    "category": "Speakers",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.6,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 15.0,
+      "width": 7.0,
+      "height": 8.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "speakers",
+      "desktop",
+      "pc",
+      "budget",
+      "usb"
+    ],
+    "averageRating": 4.1,
+    "reviewCount": 330,
+    "gtin": "0009988776764"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000155",
+    "sku": "SPKR-BAS-B71",
+    "name": "BassCore Bar 7.1 Atmos",
+    "description": "7.1.4 channel soundbar with wireless sub and up-firing drivers for Dolby Atmos.",
+    "price": 1199.0,
+    "currency": "USD",
+    "salePrice": 999.0,
+    "inStock": true,
+    "stockQuantity": 14,
+    "brand": "BassCore",
+    "category": "Speakers",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 14.5,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 120.0,
+      "width": 10.0,
+      "height": 12.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "speakers",
+      "soundbar",
+      "home-theater",
+      "dolby-atmos",
+      "pro"
+    ],
+    "averageRating": 4.8,
+    "reviewCount": 98,
+    "gtin": "0009988776765"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000106",
+    "sku": "HDPH-AUR-P900",
+    "name": "Aurion Pro 900",
+    "description": "Premium wireless over-ear headphones with adaptive noise cancellation and 40-hour battery life.",
+    "price": 349.0,
+    "currency": "USD",
+    "salePrice": 299.0,
+    "inStock": true,
+    "stockQuantity": 45,
+    "brand": "Aurion",
+    "category": "Headphones",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.28,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 20.0,
+      "width": 18.0,
+      "height": 8.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "headphones",
+      "wireless",
+      "anc",
+      "over-ear",
+      "premium"
+    ],
+    "averageRating": 4.8,
+    "reviewCount": 215,
+    "gtin": "0009988776716"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000107",
+    "sku": "HDPH-SON-TWS1",
+    "name": "Sonus One TWS",
+    "description": "True wireless earbuds with 6-hour battery, IPX5 sweat resistance, and compact charging case.",
+    "price": 79.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 250,
+    "brand": "Sonus",
+    "category": "Headphones",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.06,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 8.0,
+      "width": 6.0,
+      "height": 4.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "headphones",
+      "tws",
+      "earbuds",
+      "wireless",
+      "bluetooth"
+    ],
+    "averageRating": 4.4,
+    "reviewCount": 480,
+    "gtin": "0009988776717"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000108",
+    "sku": "HDPH-APX-G7",
+    "name": "Apex Gaming G7",
+    "description": "Wired gaming headset with 7.1 surround sound, detachable noise-cancelling mic, and RGB lighting.",
+    "price": 129.0,
+    "currency": "USD",
+    "salePrice": 119.0,
+    "inStock": true,
+    "stockQuantity": 88,
+    "brand": "Apex Audio",
+    "category": "Headphones",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.35,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 22.0,
+      "width": 20.0,
+      "height": 10.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "headphones",
+      "gaming",
+      "wired",
+      "surround",
+      "rgb"
+    ],
+    "averageRating": 4.6,
+    "reviewCount": 142,
+    "gtin": "0009988776718"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000109",
+    "sku": "HDPH-ECH-S20",
+    "name": "EchoWave Studio S20",
+    "description": "Open-back studio monitoring headphones with flat frequency response and velour ear pads.",
+    "price": 199.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 30,
+    "brand": "EchoWave",
+    "category": "Headphones",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.31,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 24.0,
+      "width": 20.0,
+      "height": 12.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "headphones",
+      "studio",
+      "wired",
+      "open-back",
+      "audiophile"
+    ],
+    "averageRating": 4.7,
+    "reviewCount": 95,
+    "gtin": "0009988776719"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000110",
+    "sku": "HDPH-GRV-FIT",
+    "name": "GrooveFit Sport",
+    "description": "IPX7 waterproof sport earbuds with secure ear hooks and 9-hour playback.",
+    "price": 89.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 120,
+    "brand": "Groove",
+    "category": "Headphones",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.04,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 10.0,
+      "width": 8.0,
+      "height": 5.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "headphones",
+      "earbuds",
+      "sport",
+      "waterproof",
+      "wireless"
+    ],
+    "averageRating": 4.5,
+    "reviewCount": 230,
+    "gtin": "0009988776720"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000111",
+    "sku": "HDPH-AUR-A50",
+    "name": "Aurion Air 50",
+    "description": "Lightweight on-ear wireless headphones. Foldable design, 25-hour battery. Perfect for commute.",
+    "price": 99.0,
+    "currency": "USD",
+    "salePrice": 79.0,
+    "inStock": true,
+    "stockQuantity": 110,
+    "brand": "Aurion",
+    "category": "Headphones",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.18,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 19.0,
+      "width": 17.0,
+      "height": 7.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "headphones",
+      "on-ear",
+      "wireless",
+      "portable",
+      "travel"
+    ],
+    "averageRating": 4.3,
+    "reviewCount": 105,
+    "gtin": "0009988776721"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000112",
+    "sku": "HDPH-SON-TWSPRO",
+    "name": "Sonus Pro TWS ANC",
+    "description": "Pro true wireless earbuds with hybrid active noise cancelling and wireless charging case.",
+    "price": 199.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 60,
+    "brand": "Sonus",
+    "category": "Headphones",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.07,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 9.0,
+      "width": 7.0,
+      "height": 4.5,
+      "unit": "cm"
+    },
+    "tags": [
+      "headphones",
+      "tws",
+      "earbuds",
+      "wireless",
+      "anc",
+      "pro"
+    ],
+    "averageRating": 4.7,
+    "reviewCount": 310,
+    "gtin": "0009988776722"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000113",
+    "sku": "HDPH-APX-GW1",
+    "name": "Apex Ghost W1",
+    "description": "Wireless 2.4Ghz low-latency gaming headset. 30-hour battery and PC/PS5 compatible.",
+    "price": 179.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": false,
+    "stockQuantity": 0,
+    "brand": "Apex Audio",
+    "category": "Headphones",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.38,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 23.0,
+      "width": 21.0,
+      "height": 11.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "headphones",
+      "gaming",
+      "wireless",
+      "low-latency",
+      "pc",
+      "ps5"
+    ],
+    "averageRating": 4.5,
+    "reviewCount": 99,
+    "gtin": "0009988776723"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000114",
+    "sku": "HDPH-ECH-S40C",
+    "name": "EchoWave Studio S40C",
+    "description": "Closed-back studio headphones for tracking and mixing. Excellent isolation.",
+    "price": 149.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 70,
+    "brand": "EchoWave",
+    "category": "Headphones",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.33,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 23.0,
+      "width": 19.0,
+      "height": 11.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "headphones",
+      "studio",
+      "wired",
+      "closed-back",
+      "monitoring"
+    ],
+    "averageRating": 4.6,
+    "reviewCount": 124,
+    "gtin": "0009988776724"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000115",
+    "sku": "HDPH-GRV-NB1",
+    "name": "GrooveFit Neckband",
+    "description": "Flexible neckband sport headphones. Magnetic earbuds and 12-hour battery life.",
+    "price": 49.0,
+    "currency": "USD",
+    "salePrice": 39.0,
+    "inStock": true,
+    "stockQuantity": 180,
+    "brand": "Groove",
+    "category": "Headphones",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.05,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 15.0,
+      "width": 12.0,
+      "height": 3.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "headphones",
+      "earbuds",
+      "sport",
+      "neckband",
+      "wireless"
+    ],
+    "averageRating": 4.2,
+    "reviewCount": 312,
+    "gtin": "0009988776725"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000116",
+    "sku": "HDPH-AUR-X1000",
+    "name": "Aurion X1000 Planar",
+    "description": "Audiophile open-back planar magnetic headphones for critical listening. Premium materials.",
+    "price": 799.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 15,
+    "brand": "Aurion",
+    "category": "Headphones",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.45,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 28.0,
+      "width": 22.0,
+      "height": 14.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "headphones",
+      "audiophile",
+      "wired",
+      "open-back",
+      "planar"
+    ],
+    "averageRating": 4.9,
+    "reviewCount": 40,
+    "gtin": "0009988776726"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000117",
+    "sku": "HDPH-SON-DOT",
+    "name": "Sonus Dot Mini",
+    "description": "Ultra-compact TWS earbuds. Simple tap controls and 20-hour total playback with case.",
+    "price": 49.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 300,
+    "brand": "Sonus",
+    "category": "Headphones",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.04,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 7.0,
+      "width": 5.0,
+      "height": 3.5,
+      "unit": "cm"
+    },
+    "tags": [
+      "headphones",
+      "tws",
+      "earbuds",
+      "wireless",
+      "compact"
+    ],
+    "averageRating": 4.3,
+    "reviewCount": 290,
+    "gtin": "0009988776727"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000118",
+    "sku": "HDPH-APX-G3",
+    "name": "Apex Gaming G3",
+    "description": "Entry-level wired gaming headset. Stereo sound, comfortable earcups, and flip-to-mute mic.",
+    "price": 49.0,
+    "currency": "USD",
+    "salePrice": 39.0,
+    "inStock": true,
+    "stockQuantity": 160,
+    "brand": "Apex Audio",
+    "category": "Headphones",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.3,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 21.0,
+      "width": 19.0,
+      "height": 9.5,
+      "unit": "cm"
+    },
+    "tags": [
+      "headphones",
+      "gaming",
+      "wired",
+      "beginner",
+      "pc"
+    ],
+    "averageRating": 4.2,
+    "reviewCount": 115,
+    "gtin": "0009988776728"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000119",
+    "sku": "HDPH-ECH-C10",
+    "name": "EchoWave City C10",
+    "description": "Simple wired on-ear headphones. Lightweight, durable, and budget-friendly.",
+    "price": 19.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 500,
+    "brand": "EchoWave",
+    "category": "Headphones",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.15,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 18.0,
+      "width": 16.0,
+      "height": 6.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "headphones",
+      "on-ear",
+      "wired",
+      "budget"
+    ],
+    "averageRating": 4.1,
+    "reviewCount": 350,
+    "gtin": "0009988776729"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000120",
+    "sku": "HDPH-GRV-X100",
+    "name": "Groove X100 Bass",
+    "description": "Wireless over-ear headphones with extra bass boost and 30-hour battery life.",
+    "price": 119.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 80,
+    "brand": "Groove",
+    "category": "Headphones",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.26,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 20.0,
+      "width": 18.0,
+      "height": 8.5,
+      "unit": "cm"
+    },
+    "tags": [
+      "headphones",
+      "wireless",
+      "over-ear",
+      "bass"
+    ],
+    "averageRating": 4.4,
+    "reviewCount": 198,
+    "gtin": "0009988776730"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000121",
+    "sku": "HDPH-AUR-P700",
+    "name": "Aurion Pro 700 NC",
+    "description": "Mid-range over-ear ANC headphones. Balanced sound, 30-hour battery, and travel case.",
+    "price": 229.0,
+    "currency": "USD",
+    "salePrice": 199.0,
+    "inStock": true,
+    "stockQuantity": 62,
+    "brand": "Aurion",
+    "category": "Headphones",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.27,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 20.0,
+      "width": 18.0,
+      "height": 8.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "headphones",
+      "wireless",
+      "anc",
+      "over-ear"
+    ],
+    "averageRating": 4.6,
+    "reviewCount": 188,
+    "gtin": "0009988776731"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000122",
+    "sku": "HDPH-SON-SP1",
+    "name": "Sonus Sport ANC",
+    "description": "True wireless sport earbuds with secure wingtips, IPX5, and active noise cancellation.",
+    "price": 149.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 70,
+    "brand": "Sonus",
+    "category": "Headphones",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.08,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 10.0,
+      "width": 8.0,
+      "height": 5.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "headphones",
+      "tws",
+      "earbuds",
+      "sport",
+      "anc",
+      "wireless"
+    ],
+    "averageRating": 4.5,
+    "reviewCount": 102,
+    "gtin": "0009988776732"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000123",
+    "sku": "HDPH-APX-AIRX",
+    "name": "Apex Air X TWS",
+    "description": "Gaming TWS earbuds with low-latency dongle for PC and mobile gaming.",
+    "price": 119.0,
+    "currency": "USD",
+    "salePrice": 99.0,
+    "inStock": true,
+    "stockQuantity": 55,
+    "brand": "Apex Audio",
+    "category": "Headphones",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.07,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 9.0,
+      "width": 6.0,
+      "height": 4.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "headphones",
+      "tws",
+      "gaming",
+      "low-latency",
+      "wireless"
+    ],
+    "averageRating": 4.3,
+    "reviewCount": 81,
+    "gtin": "0009988776733"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000124",
+    "sku": "HDPH-ECH-P50",
+    "name": "EchoWave Pro P50",
+    "description": "Professional closed-back planar headphones for studio mastering.",
+    "price": 499.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 20,
+    "brand": "EchoWave",
+    "category": "Headphones",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.41,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 25.0,
+      "width": 21.0,
+      "height": 13.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "headphones",
+      "studio",
+      "wired",
+      "planar",
+      "audiophile"
+    ],
+    "averageRating": 4.8,
+    "reviewCount": 35,
+    "gtin": "0009988776734"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000125",
+    "sku": "HDPH-GRV-GO",
+    "name": "Groove Go On-Ear",
+    "description": "Colorful and lightweight Bluetooth on-ear headphones for kids and teens.",
+    "price": 39.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 220,
+    "brand": "Groove",
+    "category": "Headphones",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.16,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 18.0,
+      "width": 16.0,
+      "height": 6.5,
+      "unit": "cm"
+    },
+    "tags": [
+      "headphones",
+      "on-ear",
+      "wireless",
+      "kids",
+      "budget"
+    ],
+    "averageRating": 4.2,
+    "reviewCount": 188,
+    "gtin": "0009988776735"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000126",
+    "sku": "HDPH-AUR-W10",
+    "name": "Aurion Work 10",
+    "description": "On-ear UC headset with noise-cancelling boom mic. USB-A and Bluetooth.",
+    "price": 139.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 75,
+    "brand": "Aurion",
+    "category": "Headphones",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.19,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 19.0,
+      "width": 17.0,
+      "height": 7.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "headphones",
+      "headset",
+      "office",
+      "wireless",
+      "uc"
+    ],
+    "averageRating": 4.5,
+    "reviewCount": 92,
+    "gtin": "0009988776736"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000127",
+    "sku": "HDPH-SON-BC1",
+    "name": "Sonus Bone Conduction 1",
+    "description": "Open-ear bone conduction headphones. IP67 waterproof, for running and cycling.",
+    "price": 129.0,
+    "currency": "USD",
+    "salePrice": 109.0,
+    "inStock": true,
+    "stockQuantity": 60,
+    "brand": "Sonus",
+    "category": "Headphones",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.03,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 14.0,
+      "width": 10.0,
+      "height": 5.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "headphones",
+      "bone-conduction",
+      "sport",
+      "wireless",
+      "open-ear"
+    ],
+    "averageRating": 4.6,
+    "reviewCount": 115,
+    "gtin": "0009988776737"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000128",
+    "sku": "HDPH-APX-G9X",
+    "name": "Apex Phantom G9X Pro",
+    "description": "Flagship wireless gaming headset. Planar drivers, AI noise-cancelling mic, and dual-source audio.",
+    "price": 299.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 25,
+    "brand": "Apex Audio",
+    "category": "Headphones",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.39,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 23.0,
+      "width": 21.0,
+      "height": 11.5,
+      "unit": "cm"
+    },
+    "tags": [
+      "headphones",
+      "gaming",
+      "wireless",
+      "planar",
+      "pro"
+    ],
+    "averageRating": 4.8,
+    "reviewCount": 76,
+    "gtin": "0009988776738"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000129",
+    "sku": "HDPH-ECH-DJ1",
+    "name": "EchoWave DJ One",
+    "description": "Professional DJ headphones with swiveling earcups, coiled cable, and high SPL.",
+    "price": 99.0,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 90,
+    "brand": "EchoWave",
+    "category": "Headphones",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.29,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 21.0,
+      "width": 18.0,
+      "height": 10.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "headphones",
+      "dj",
+      "wired",
+      "closed-back"
+    ],
+    "averageRating": 4.5,
+    "reviewCount": 133,
+    "gtin": "0009988776739"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000130",
+    "sku": "HDPH-GRV-S1",
+    "name": "Groove SleepBuds S1",
+    "description": "Ultra-soft silicone earbuds designed for sleeping. Noise-isolating.",
+    "price": 29.0,
+    "currency": "USD",
+    "salePrice": 25.0,
+    "inStock": true,
+    "stockQuantity": 400,
+    "brand": "Groove",
+    "category": "Headphones",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.02,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 7.0,
+      "width": 7.0,
+      "height": 3.0,
+      "unit": "cm"
+    },
+    "tags": [
+      "headphones",
+      "earbuds",
+      "sleep",
+      "wired"
+    ],
+    "averageRating": 4.1,
+    "reviewCount": 260,
+    "gtin": "0009988776740"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000156",
+    "sku": "CBL-HDMI-P8K-2M",
+    "name": "ProLink 8K HDMI 2.1 Cable (2m)",
+    "description": "Certified 48Gbps Ultra High Speed HDMI cable. Supports 8K@60Hz, 4K@120Hz, and eARC. Braided nylon jacket.",
+    "price": 39.99,
+    "currency": "USD",
+    "salePrice": 34.99,
+    "inStock": true,
+    "stockQuantity": 350,
+    "brand": "ProLink",
+    "category": "AV Cables",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.15,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 200.0,
+      "width": 1.0,
+      "height": 0.5,
+      "unit": "cm"
+    },
+    "tags": [
+      "cable",
+      "hdmi",
+      "8k",
+      "4k-120hz",
+      "hdmi-2.1",
+      "braided"
+    ],
+    "averageRating": 4.8,
+    "reviewCount": 412,
+    "gtin": "0009988776766"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000157",
+    "sku": "CBL-AUD-RCA-3M",
+    "name": "AudioCore Stereo RCA Cable (3m)",
+    "description": "Dual RCA male-to-male stereo audio cable. Gold-plated connectors and oxygen-free copper (OFC) for clear sound.",
+    "price": 19.99,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 600,
+    "brand": "AudioCore",
+    "category": "AV Cables",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.2,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 300.0,
+      "width": 1.2,
+      "height": 0.6,
+      "unit": "cm"
+    },
+    "tags": [
+      "cable",
+      "audio",
+      "rca",
+      "stereo",
+      "wired",
+      "hifi"
+    ],
+    "averageRating": 4.6,
+    "reviewCount": 215,
+    "gtin": "0009988776767"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000158",
+    "sku": "CBL-OPT-TOS-1.5M",
+    "name": "Digital Optical Audio Cable (1.5m)",
+    "description": "Toslink optical audio cable for soundbars, home theaters, and gaming consoles. Durable PVC jacket.",
+    "price": 12.99,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 800,
+    "brand": "ConnectX",
+    "category": "AV Cables",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.08,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 150.0,
+      "width": 0.6,
+      "height": 0.6,
+      "unit": "cm"
+    },
+    "tags": [
+      "cable",
+      "audio",
+      "optical",
+      "toslink",
+      "digital",
+      "soundbar"
+    ],
+    "averageRating": 4.7,
+    "reviewCount": 730,
+    "gtin": "0009988776768"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000159",
+    "sku": "CBL-HDMI-4K-5M",
+    "name": "Basic 4K HDMI 2.0 Cable (5m)",
+    "description": "Reliable 18Gbps High Speed HDMI cable. Supports 4K@60Hz, HDR, and ARC. 5-meter length.",
+    "price": 24.99,
+    "currency": "USD",
+    "salePrice": 19.99,
+    "inStock": true,
+    "stockQuantity": 420,
+    "brand": "ConnectX",
+    "category": "AV Cables",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.3,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 500.0,
+      "width": 0.8,
+      "height": 0.4,
+      "unit": "cm"
+    },
+    "tags": [
+      "cable",
+      "hdmi",
+      "4k",
+      "hdmi-2.0",
+      "5m"
+    ],
+    "averageRating": 4.5,
+    "reviewCount": 1105,
+    "gtin": "0009988776769"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000160",
+    "sku": "CBL-SUB-RCA-4M",
+    "name": "Subwoofer RCA Cable (4m)",
+    "description": "Single RCA male-to-male cable for connecting a home theater subwoofer. Dual shielding.",
+    "price": 17.99,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 280,
+    "brand": "AudioCore",
+    "category": "AV Cables",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.22,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 400.0,
+      "width": 0.7,
+      "height": 0.7,
+      "unit": "cm"
+    },
+    "tags": [
+      "cable",
+      "audio",
+      "rca",
+      "subwoofer",
+      "home-theater"
+    ],
+    "averageRating": 4.6,
+    "reviewCount": 190,
+    "gtin": "0009988776770"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000161",
+    "sku": "CBL-HDMI-FIBER-10M",
+    "name": "ProLink 8K Fiber Optic HDMI (10m)",
+    "description": "Active optical HDMI 2.1 cable for long-distance 8K/4K 120Hz runs. No signal loss. 10 meters.",
+    "price": 119.99,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 75,
+    "brand": "ProLink",
+    "category": "AV Cables",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.5,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 1000.0,
+      "width": 0.5,
+      "height": 0.5,
+      "unit": "cm"
+    },
+    "tags": [
+      "cable",
+      "hdmi",
+      "8k",
+      "fiber-optic",
+      "10m",
+      "active"
+    ],
+    "averageRating": 4.8,
+    "reviewCount": 112,
+    "gtin": "0009988776771"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000162",
+    "sku": "CBL-AUD-3.5-2M",
+    "name": "Auxiliary Audio Cable (2m)",
+    "description": "3.5mm male-to-male TRS stereo audio cable. Slim connectors. For car, phone, or headphones.",
+    "price": 9.99,
+    "currency": "USD",
+    "salePrice": 7.99,
+    "inStock": true,
+    "stockQuantity": 1200,
+    "brand": "ConnectX",
+    "category": "AV Cables",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.05,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 200.0,
+      "width": 0.4,
+      "height": 0.4,
+      "unit": "cm"
+    },
+    "tags": [
+      "cable",
+      "audio",
+      "aux",
+      "3.5mm",
+      "stereo"
+    ],
+    "averageRating": 4.4,
+    "reviewCount": 1540,
+    "gtin": "0009988776772"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000163",
+    "sku": "CBL-SPKR-16G-15M",
+    "name": "16-Gauge Speaker Wire (15m)",
+    "description": "15-meter (50-foot) spool of 16 AWG speaker wire. OFC copper, flexible clear jacket.",
+    "price": 22.99,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 330,
+    "brand": "AudioCore",
+    "category": "AV Cables",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.8,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 1500.0,
+      "width": 0.4,
+      "height": 0.2,
+      "unit": "cm"
+    },
+    "tags": [
+      "cable",
+      "speaker-wire",
+      "16-gauge",
+      "ofc",
+      "hifi"
+    ],
+    "averageRating": 4.7,
+    "reviewCount": 610,
+    "gtin": "0009988776773"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000164",
+    "sku": "CBL-HDMI-A90-1M",
+    "name": "90-Degree 4K HDMI Cable (1m)",
+    "description": "4K@60Hz HDMI 2.0 cable with a right-angle (90-degree) connector. Ideal for tight spaces behind TVs.",
+    "price": 14.99,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 190,
+    "brand": "ConnectX",
+    "category": "AV Cables",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.09,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 100.0,
+      "width": 0.8,
+      "height": 0.4,
+      "unit": "cm"
+    },
+    "tags": [
+      "cable",
+      "hdmi",
+      "4k",
+      "right-angle",
+      "tv-mount"
+    ],
+    "averageRating": 4.6,
+    "reviewCount": 182,
+    "gtin": "0009988776774"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000165",
+    "sku": "CBL-AUD-3.5-2RCA-2M",
+    "name": "3.5mm to 2RCA Audio Cable (2m)",
+    "description": "Connects phone or laptop (3.5mm) to a stereo system or receiver (2x RCA).",
+    "price": 11.99,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 720,
+    "brand": "ConnectX",
+    "category": "AV Cables",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.1,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 200.0,
+      "width": 0.8,
+      "height": 0.4,
+      "unit": "cm"
+    },
+    "tags": [
+      "cable",
+      "audio",
+      "adapter",
+      "3.5mm",
+      "rca",
+      "stereo"
+    ],
+    "averageRating": 4.7,
+    "reviewCount": 980,
+    "gtin": "0009988776775"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000166",
+    "sku": "CBL-DP-4K-2M",
+    "name": "DisplayPort 1.4 Cable (2m)",
+    "description": "DP 1.4 cable supports 8K@60Hz and 4K@144Hz. VESA certified, with locking connectors for secure connection.",
+    "price": 18.99,
+    "currency": "USD",
+    "salePrice": 16.99,
+    "inStock": true,
+    "stockQuantity": 310,
+    "brand": "ProLink",
+    "category": "AV Cables",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.14,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 200.0,
+      "width": 1.0,
+      "height": 0.5,
+      "unit": "cm"
+    },
+    "tags": [
+      "cable",
+      "displayport",
+      "dp-1.4",
+      "8k",
+      "gaming",
+      "pc"
+    ],
+    "averageRating": 4.8,
+    "reviewCount": 515,
+    "gtin": "0009988776776"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000167",
+    "sku": "CBL-AUD-XLR-M-F-3M",
+    "name": "Pro Balanced XLR Cable (3m)",
+    "description": "3-meter Male-to-Female XLR cable for microphones or studio monitors. 98% braided shield.",
+    "price": 21.99,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 220,
+    "brand": "AudioCore",
+    "category": "AV Cables",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.25,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 300.0,
+      "width": 0.7,
+      "height": 0.7,
+      "unit": "cm"
+    },
+    "tags": [
+      "cable",
+      "audio",
+      "xlr",
+      "microphone",
+      "studio",
+      "balanced"
+    ],
+    "averageRating": 4.9,
+    "reviewCount": 305,
+    "gtin": "0009988776777"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000168",
+    "sku": "CBL-HDMI-MINI-1.5M",
+    "name": "Mini HDMI to HDMI Cable (1.5m)",
+    "description": "4K High Speed Mini-HDMI (Type C) to HDMI (Type A) cable. For cameras, camcorders, and tablets.",
+    "price": 13.99,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 160,
+    "brand": "ConnectX",
+    "category": "AV Cables",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.1,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 150.0,
+      "width": 0.7,
+      "height": 0.3,
+      "unit": "cm"
+    },
+    "tags": [
+      "cable",
+      "hdmi",
+      "mini-hdmi",
+      "4k",
+      "camera"
+    ],
+    "averageRating": 4.5,
+    "reviewCount": 240,
+    "gtin": "0009988776778"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000169",
+    "sku": "CBL-COMP-RCA-2M",
+    "name": "Component Video Cable (2m)",
+    "description": "5-RCA Component (YPbPr) video and stereo audio cable. For legacy consoles and DVD players.",
+    "price": 16.99,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 85,
+    "brand": "RetroCable",
+    "category": "AV Cables",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.3,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 200.0,
+      "width": 2.5,
+      "height": 0.5,
+      "unit": "cm"
+    },
+    "tags": [
+      "cable",
+      "video",
+      "component",
+      "rca",
+      "retro-gaming"
+    ],
+    "averageRating": 4.7,
+    "reviewCount": 92,
+    "gtin": "0009988776779"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000170",
+    "sku": "CBL-SPKR-BNANA-2PK-2M",
+    "name": "Banana Plug Speaker Cables (2-Pack, 2m)",
+    "description": "Pair of 2m, 14-gauge speaker cables pre-terminated with gold-plated banana plugs.",
+    "price": 29.99,
+    "currency": "USD",
+    "salePrice": 24.99,
+    "inStock": true,
+    "stockQuantity": 210,
+    "brand": "AudioCore",
+    "category": "AV Cables",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.4,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 200.0,
+      "width": 1.0,
+      "height": 0.5,
+      "unit": "cm"
+    },
+    "tags": [
+      "cable",
+      "speaker-wire",
+      "banana-plug",
+      "hifi",
+      "audio"
+    ],
+    "averageRating": 4.8,
+    "reviewCount": 315,
+    "gtin": "0009988776780"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000171",
+    "sku": "CBL-HDMI-FLAT-3M",
+    "name": "Flat 4K HDMI 2.0 Cable (3m)",
+    "description": "Low-profile flat HDMI cable. 4K@60Hz, 18Gbps. Perfect for running under carpets or along baseboards.",
+    "price": 19.99,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 170,
+    "brand": "ConnectX",
+    "category": "AV Cables",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.2,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 300.0,
+      "width": 1.2,
+      "height": 0.2,
+      "unit": "cm"
+    },
+    "tags": [
+      "cable",
+      "hdmi",
+      "4k",
+      "flat",
+      "stealth"
+    ],
+    "averageRating": 4.5,
+    "reviewCount": 205,
+    "gtin": "0009988776781"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000172",
+    "sku": "CBL-HDMI-DP-2M",
+    "name": "HDMI to DisplayPort Cable (2m)",
+    "description": "Uni-directional 2m cable. Connects an HDMI source (PC, console) to a DisplayPort monitor. 4K@60Hz.",
+    "price": 23.99,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 115,
+    "brand": "ProLink",
+    "category": "AV Cables",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.13,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 200.0,
+      "width": 1.0,
+      "height": 0.5,
+      "unit": "cm"
+    },
+    "tags": [
+      "cable",
+      "adapter",
+      "hdmi",
+      "displayport",
+      "4k",
+      "pc"
+    ],
+    "averageRating": 4.3,
+    "reviewCount": 166,
+    "gtin": "0009988776782"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000173",
+    "sku": "CBL-AUD-TRS-2M",
+    "name": "1/4-inch TRS Balanced Cable (2m)",
+    "description": "2-meter, 1/4\" TRS male-to-male balanced audio cable for studio monitors or audio interfaces.",
+    "price": 14.99,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 290,
+    "brand": "AudioCore",
+    "category": "AV Cables",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.18,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 200.0,
+      "width": 0.6,
+      "height": 0.6,
+      "unit": "cm"
+    },
+    "tags": [
+      "cable",
+      "audio",
+      "trs",
+      "balanced",
+      "studio",
+      "1/4-inch"
+    ],
+    "averageRating": 4.7,
+    "reviewCount": 222,
+    "gtin": "0009988776783"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000174",
+    "sku": "CBL-DP-MINI-2M",
+    "name": "Mini DisplayPort to DP Cable (2m)",
+    "description": "2-meter Mini DP to DisplayPort 1.4 cable. 8K@60Hz/4K@144Hz. For MacBooks, Surface, and monitors.",
+    "price": 17.99,
+    "currency": "USD",
+    "salePrice": 15.99,
+    "inStock": true,
+    "stockQuantity": 140,
+    "brand": "ProLink",
+    "category": "AV Cables",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.12,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 200.0,
+      "width": 1.0,
+      "height": 0.5,
+      "unit": "cm"
+    },
+    "tags": [
+      "cable",
+      "displayport",
+      "mini-dp",
+      "8k",
+      "pc",
+      "macbook"
+    ],
+    "averageRating": 4.6,
+    "reviewCount": 195,
+    "gtin": "0009988776784"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000175",
+    "sku": "CBL-HDMI-MICRO-1M",
+    "name": "Micro HDMI to HDMI Cable (1m)",
+    "description": "4K High Speed Micro-HDMI (Type D) to HDMI (Type A) cable. For action cameras and some mobile devices.",
+    "price": 12.99,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 135,
+    "brand": "ConnectX",
+    "category": "AV Cables",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.07,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 100.0,
+      "width": 0.6,
+      "height": 0.3,
+      "unit": "cm"
+    },
+    "tags": [
+      "cable",
+      "hdmi",
+      "micro-hdmi",
+      "4k",
+      "camera",
+      "gopro"
+    ],
+    "averageRating": 4.4,
+    "reviewCount": 173,
+    "gtin": "0009988776785"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000176",
+    "sku": "CBL-AUD-TS-3M",
+    "name": "1/4-inch TS Instrument Cable (3m)",
+    "description": "3-meter (10-foot) 1/4\" TS unbalanced cable for guitar, bass, or keyboard. Low noise shielding.",
+    "price": 16.99,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": false,
+    "stockQuantity": 0,
+    "brand": "AudioCore",
+    "category": "AV Cables",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.2,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 300.0,
+      "width": 0.6,
+      "height": 0.6,
+      "unit": "cm"
+    },
+    "tags": [
+      "cable",
+      "audio",
+      "ts",
+      "unbalanced",
+      "instrument",
+      "guitar"
+    ],
+    "averageRating": 4.7,
+    "reviewCount": 288,
+    "gtin": "0009988776786"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000177",
+    "sku": "CBL-HDMI-P8K-0.5M",
+    "name": "ProLink 8K HDMI 2.1 Cable (0.5m)",
+    "description": "Short 0.5m 48Gbps Ultra High Speed HDMI cable. Perfect for stacking AV receivers and consoles.",
+    "price": 24.99,
+    "currency": "USD",
+    "salePrice": 19.99,
+    "inStock": true,
+    "stockQuantity": 210,
+    "brand": "ProLink",
+    "category": "AV Cables",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.06,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 50.0,
+      "width": 1.0,
+      "height": 0.5,
+      "unit": "cm"
+    },
+    "tags": [
+      "cable",
+      "hdmi",
+      "8k",
+      "hdmi-2.1",
+      "short"
+    ],
+    "averageRating": 4.9,
+    "reviewCount": 130,
+    "gtin": "0009988776787"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000178",
+    "sku": "CBL-AUD-RCA-Y-1M",
+    "name": "RCA Y-Splitter Cable (1M)",
+    "description": "1-Male to 2-Female RCA Y-adapter. Used for splitting a subwoofer signal or other mono source.",
+    "price": 9.99,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 410,
+    "brand": "ConnectX",
+    "category": "AV Cables",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.07,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 100.0,
+      "width": 0.8,
+      "height": 0.4,
+      "unit": "cm"
+    },
+    "tags": [
+      "cable",
+      "audio",
+      "rca",
+      "splitter",
+      "adapter",
+      "subwoofer"
+    ],
+    "averageRating": 4.5,
+    "reviewCount": 152,
+    "gtin": "0009988776788"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000179",
+    "sku": "CBL-OPT-MINI-1M",
+    "name": "Mini-Toslink Optical Cable (1m)",
+    "description": "Digital Optical cable with 3.5mm Mini-Toslink connector. For laptops (MacBook Pro) and portable audio.",
+    "price": 14.99,
+    "currency": "USD",
+    "salePrice": null,
+    "inStock": true,
+    "stockQuantity": 95,
+    "brand": "AudioCore",
+    "category": "AV Cables",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.06,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 100.0,
+      "width": 0.6,
+      "height": 0.6,
+      "unit": "cm"
+    },
+    "tags": [
+      "cable",
+      "audio",
+      "optical",
+      "toslink",
+      "mini-toslink",
+      "macbook"
+    ],
+    "averageRating": 4.6,
+    "reviewCount": 88,
+    "gtin": "0009988776789"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-000000000180",
+    "sku": "CBL-HDMI-4K-10M",
+    "name": "Active 4K HDMI 2.0 Cable (10m)",
+    "description": "Active 10-meter (33ft) HDMI cable with signal booster. Delivers 4K@60Hz HDR over long distance.",
+    "price": 49.99,
+    "currency": "USD",
+    "salePrice": 44.99,
+    "inStock": true,
+    "stockQuantity": 110,
+    "brand": "ConnectX",
+    "category": "AV Cables",
+    "images": [
+      "/static/img/placeholder.png"
+    ],
+    "thumbnail": "/static/img/placeholder.png",
+    "weight": 0.7,
+    "weightUnit": "kg",
+    "dimensions": {
+      "length": 1000.0,
+      "width": 0.9,
+      "height": 0.5,
+      "unit": "cm"
+    },
+    "tags": [
+      "cable",
+      "hdmi",
+      "4k",
+      "10m",
+      "active",
+      "long-run"
+    ],
+    "averageRating": 4.4,
+    "reviewCount": 146,
+    "gtin": "0009988776790"
+  }
+]
